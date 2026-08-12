@@ -27,9 +27,14 @@ window.siteData = {
       "label": "Volunteering"
     },
     {
+      "url": "files/sponsorship.pdf",
+      "label": "Sponsorship Form"
+    },
+    {
       "url": "files/determinationletter.pdf",
       "label": "501c(3) Letter of Determination"
     }
+
   ],
   "schedule": [
     { "date": "August 11", "time": "7:00 AM", "event": "First Day of School", "location": "East Lake High School" }
