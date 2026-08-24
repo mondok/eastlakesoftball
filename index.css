@@ -76,6 +76,41 @@ body {
   letter-spacing: 0.08em;
 }
 
+/* Callout banner */
+.callout-banner {
+  display: block;
+  width: min(940px, calc(100% - 40px));
+  margin: 24px auto 0;
+  padding: 20px 24px;
+  background: var(--gold);
+  border-radius: 12px;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(27, 58, 107, 0.18);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.callout-banner:hover {
+  box-shadow: 0 6px 18px rgba(27, 58, 107, 0.28);
+  transform: translateY(-1px);
+}
+
+.callout-title {
+  display: block;
+  color: var(--navy-dark);
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.callout-sub {
+  display: block;
+  margin-top: 2px;
+  color: var(--navy);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
 /* Sections */
 .section {
   padding: 36px 0 8px;
