@@ -77,11 +77,11 @@
             row.classList.add('today');
           }
 
-          // Append day of the week when the date parses (season year: 2026)
+          // Append day of the week when the date parses (season year: 2027)
           let dateText = item.date;
           const match = itemDate.match(/([A-Za-z]+)\s(\d+)/);
           if (match) {
-            const date = new Date(`${match[1]} ${match[2]}, 2026`);
+            const date = new Date(`${match[1]} ${match[2]}, 2027`);
             if (!isNaN(date.getTime())) {
               const dayOfWeek = date.toLocaleDateString('en-US', { weekday: 'long' });
               dateText = `${item.date} (${dayOfWeek})`;
@@ -148,7 +148,7 @@
 
     <section class="section">
       <div class="container">
-        <h2>2026 Schedule</h2>
+        <h2>2027 Schedule</h2>
         <div class="schedule-wrap">
           <table class="schedule">
             <thead>

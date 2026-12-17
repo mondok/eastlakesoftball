@@ -37,7 +37,28 @@ window.siteData = {
 
   ],
   "schedule": [
-    { "date": "August 11", "time": "7:00 AM", "event": "First Day of School", "location": "East Lake High School" }
+    { "date": "February 9", "time": "7:00 PM", "event": "Tarpon Springs High School", "location": "Tarpon Springs High School" },
+    { "date": "February 10", "time": "7:00 PM", "event": "St. Petersburg High School", "location": "East Lake High School" },
+    { "date": "February 11", "time": "7:00 PM", "event": "Sickles High School", "location": "East Lake High School" },
+    { "date": "February 16", "time": "7:00 PM", "event": "Clearwater High School", "location": "Clearwater High School" },
+    { "date": "February 17", "time": "7:00 PM", "event": "Pinellas Park High School", "location": "Pinellas Park High School" },
+    { "date": "February 19", "time": "7:00 PM", "event": "Hollins High School", "location": "East Lake High School" },
+    { "date": "February 22", "time": "6:00 PM", "event": "Canterbury School", "location": "East Lake High School" },
+    { "date": "February 23", "time": "7:00 PM", "event": "Steinbrenner High School", "location": "East Lake High School" },
+    { "date": "February 24", "time": "4:00 PM", "event": "Shorecrest Preparatory School", "location": "Shorecrest Preparatory School" },
+    { "date": "February 25", "time": "6:00 PM", "event": "Berkeley Prep High School", "location": "Berkeley Prep High School" },
+    { "date": "March 8", "time": "5:00 PM", "event": "Palm Harbor University High School", "location": "Palm Harbor University High School" },
+    { "date": "March 10", "time": "7:00 PM", "event": "River Ridge High School", "location": "River Ridge High School" },
+    { "date": "March 11", "time": "7:00 PM", "event": "Gulf High School", "location": "Gulf High School" },
+    { "date": "March 22", "time": "7:00 PM", "event": "Seminole High School", "location": "East Lake High School" },
+    { "date": "March 23", "time": "7:00 PM", "event": "Northeast High School", "location": "Northeast High School" },
+    { "date": "March 30", "time": "7:00 PM", "event": "PCAC Championships", "location": "TBA" },
+    { "date": "March 31", "time": "6:00 PM", "event": "Berkeley Prep High School", "location": "East Lake High School" },
+    { "date": "April 2", "time": "TBA", "event": "Docs-4-Life Tournament", "location": "TBA" },
+    { "date": "April 3", "time": "TBA", "event": "Docs-4-Life Tournament", "location": "TBA" },
+    { "date": "April 6", "time": "7:00 PM", "event": "Osceola High School", "location": "East Lake High School" },
+    { "date": "April 8", "time": "6:00 PM", "event": "Hernando High School", "location": "Hernando High School" },
+    { "date": "April 12", "time": "7:00 PM", "event": "Countryside High School", "location": "East Lake High School" }
   ],
   "archive": [
      {
