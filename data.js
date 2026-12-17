@@ -3,10 +3,6 @@ window.siteData = {
   ],
   "links": [
     {
-      "url": "https://bsnteamsports.com/shop/Q9XARJQtAb",
-      "label": "2026 Spirit Wear"
-    },
-    {
       "url": "https://x.com/elhs_softball",
       "label": "Twitter/X"
     },
